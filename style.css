@@ -48,7 +48,6 @@ nav {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    margin: 0 auto;
     padding: 12px 0;
     gap: 40%;
 }
@@ -439,13 +438,13 @@ reponsive work*/
 
 @media screen and (max-width: 700px) {
     header {
-        width: 100%;
-        background-color: #fff8f3;
+        display: flex;
+        justify-content: center;
         position: fixed;
     }
 
     nav {
-        width: 500px;
+        width: 400px;
         gap: 20%;
         margin: 2px;
     }
