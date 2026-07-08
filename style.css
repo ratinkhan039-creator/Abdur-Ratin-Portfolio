@@ -1,0 +1,556 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+img {
+    max-width: 100%
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.common-btn {
+    width: 150px;
+    padding: 10px 20px;
+    background-color: #fd6e0a;
+    border: none;
+    color: white;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+.common-btn2 {
+    width: 150px;
+    padding: 10px 20px;
+    background-color: white;
+    color: #fd6e0a;
+    border: 1px solid #fd6e0a;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/*navber start*/
+
+header {
+    width: 100%;
+    background-color: #fff8f3;
+    position: fixed;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 auto;
+    padding: 12px 0;
+    gap: 40%;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    width: 25%;
+}
+
+header nav ul li {
+    list-style: none;
+}
+
+header nav .nav-logo p {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+header nav .nav-logo p span {
+    color: #fd6e0a;
+}
+
+header nav ul li a {
+    padding: 10px 20px;
+    border: 1px solid #fff8f3;
+}
+
+header nav ul li a:hover {
+    width: 150px;
+    padding: 10px 20px;
+    background-color: #fd6e0a;
+    color: #fff8f3;
+    border-radius: 12px;
+}
+
+/* navber end*/
+
+/*hero section start*/
+.hero-section-perent {
+    background-color: #fff8f3;
+    padding-top: 60px;
+}
+
+.hero-perent {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1050px;
+    margin: 0 auto;
+
+}
+
+.hero-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-bg {
+    background-image: url(b14-web-dev-portfolio/images/header_bg.png);
+    height: 500px;
+    width: 940px;
+    display: grid;
+    justify-content: end;
+}
+
+.my-photo {
+    height: 500px;
+    width: 540px;
+}
+
+.hero-section-img {
+    width: 400px;
+}
+
+.i-am p {
+    font-size: 27px;
+}
+
+.name p {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* hero section end*/
+
+/*start about us*/
+.about-section-perent {
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-perent {
+    max-width: 900px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff8f3;
+    height: 440px;
+    padding: 0 80px;
+    gap: 50px;
+}
+
+.about-perent p {
+    color: gray;
+}
+
+.about-perent h4 {
+    font-size: 28px;
+}
+
+.about-info {
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+}
+
+.info-1 {
+    color: gray;
+}
+
+.info-2 {
+    font-weight: 600;
+}
+
+/*about section end
+
+start What ido section */
+
+.what-ido-section-perent {
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.what-ido-perent {
+    max-width: 1050px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 440px;
+    padding: 0 80px;
+    gap: 50px;
+}
+
+.what-ido-perent p {
+    color: gray;
+    line-height: 20px;
+}
+
+.what-ido-perent .what-ido-title {
+    font-size: 28px;
+}
+
+.ido-skill-perent {
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    gap: 20px;
+}
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 0 20px rgb(215, 215, 215);
+    padding: 30px 20px;
+    gap: 8%;
+}
+
+.skill-head {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 180px;
+    gap: 15px;
+}
+
+.skill-head img {
+    width: 36px;
+}
+
+.skill-head-img {
+    display: flex;
+    gap: 15px;
+}
+
+.skill p {
+    font-size: 12px;
+    color: grey;
+}
+
+/*end what i do section*/
+/*start resume section*/
+
+.resume-section-perent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+    width: 100%;
+    background-color: #fff8f3;
+}
+
+.resume-perent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 1050px;
+    gap: 80px;
+}
+
+.resume-all-info {
+    display: grid;
+    grid-template-columns: repeat(2, 500px);
+    gap: 25px;
+}
+
+.resume-perent .resume-title {
+    font-size: 28px;
+}
+
+.resume-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.resume-info p {
+    color: gray;
+    line-height: 20px;
+    font-size: 13px;
+}
+
+.resume-all-info h4 {
+    font-size: 18px;
+    color: rgb(95, 95, 95);
+}
+
+#resume-title {
+    font-size: 24px;
+    color: rgb(95, 95, 95);
+}
+
+/*resume section end
+
+work section start*/
+
+.work-section-perent {
+    height: 800px;
+    width: 100%;
+}
+
+.work-perent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1050px;
+    margin: 0 auto;
+    height: 850px;
+    padding-top: 80px;
+    gap: 30px;
+}
+
+.work-item-perent img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.work-item-perent {
+    display: grid;
+    gap: 20px;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 200px;
+    grid-template-areas:
+        "one two three"
+        "four two six"
+        "four five six"
+    ;
+}
+
+.work-item-1 {
+    grid-area: one;
+}
+
+.work-item-2 {
+    grid-area: two;
+}
+
+.work-item-3 {
+    grid-area: three;
+}
+
+.work-item-4 {
+    grid-area: four;
+}
+
+.work-item-5 {
+    grid-area: five;
+}
+
+.work-item-6 {
+    grid-area: six;
+}
+
+.work-perent h4 {
+    font-size: 28px;
+}
+
+/* work section end
+start contact section*/
+
+.contuct-section-perent {
+    width: 100%;
+    background-color: #fff8f3;
+}
+
+.contuct-perent {
+    display: flex;
+    justify-content: center;
+    max-width: 1050px;
+    margin: 0 auto;
+    height: 600px;
+}
+
+.contuct-right {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    padding-top: 80px;
+    gap: 5%;
+}
+
+.contuct-right h4,
+.contuct-left {
+    font-size: 28px;
+}
+
+.contuct-right p {
+    color: gray;
+    line-height: 27px;
+}
+
+.contuct-right-img {
+    display: flex;
+    gap: 20px;
+}
+
+.contuct-left {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    padding-top: 80px;
+    gap: 5%;
+}
+
+.contuct-left input {
+    height: 50px;
+    width: 400px;
+    padding: 0 30px;
+    border: none;
+}
+
+.contuct-left textarea {
+    padding: 20px;
+    border: none;
+}
+
+/* contuct section end
+
+reponsive work*/
+
+@media screen and (max-width: 700px) {
+    header {
+        width: 100%;
+        background-color: #fff8f3;
+        position: fixed;
+    }
+
+    nav {
+        width: 500px;
+        gap: 20%;
+        margin: 2px;
+    }
+
+    header nav ul {
+        gap: 5px;
+        width: 250px;
+    }
+
+    header nav .nav-logo p {
+        font-size: 20px;
+    }
+
+    header nav ul li a {
+        padding: 10px;
+    }
+
+    header nav ul li a:hover {
+        width: 150px;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    /* navber end*/
+
+    /*hero section start*/
+    .hero-section-perent {
+        padding-top: 60px;
+    }
+
+    .hero-perent {
+        display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+    }
+
+    .hero-right {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 400px;
+        padding: 0px 0px 0px 40px;
+    }
+
+    .hero-bg {
+        width: 500px;
+    }
+
+    .my-photo {
+        height: 500px;
+        width: 420px;
+    }
+
+    /* hero section end*/
+
+    /*start about us*/
+    .about-perent {
+        max-width: 250px;
+        height: 540px;
+        padding: 0 80px;
+        gap: 30px;
+    }
+    .info{
+        display: grid;
+        justify-content: start;
+        font-size: 15px;
+    }
+    .about-info {
+        display: grid;
+        justify-content: start;
+        grid-template-columns: repeat(2, 140px);
+        grid-template-areas: 
+        "one five"
+        "two six"
+        "three seven"
+        "four eight";
+
+    }
+    .a11{
+        grid-area: one;
+    }
+    .a22{
+        grid-area: two;
+    }
+    .a33{
+        grid-area: three;
+    }
+    .a44{
+        grid-area: four;
+    }
+    .a55{
+        grid-area: five;
+    }
+    .a66{
+        grid-area: six;
+    }
+    .a77{
+        grid-area: seven;
+    }
+    .a88{
+        grid-area: eight;
+    }
+
+    /*about section end
+
+    start What ido section */
+
+}
