@@ -508,49 +508,123 @@ reponsive work*/
         padding: 0 80px;
         gap: 30px;
     }
-    .info{
+
+    .info {
         display: grid;
         justify-content: start;
-        font-size: 15px;
+        font-size: 12px;
     }
+
     .about-info {
         display: grid;
         justify-content: start;
-        grid-template-columns: repeat(2, 140px);
-        grid-template-areas: 
-        "one five"
-        "two six"
-        "three seven"
-        "four eight";
+        grid-template-columns: repeat(2, 120px);
+        grid-template-areas:
+            "one five"
+            "two six"
+            "three seven"
+            "four eight";
 
     }
-    .a11{
+
+    .a11 {
         grid-area: one;
     }
-    .a22{
+
+    .a22 {
         grid-area: two;
     }
-    .a33{
+
+    .a33 {
         grid-area: three;
     }
-    .a44{
+
+    .a44 {
         grid-area: four;
     }
-    .a55{
+
+    .a55 {
         grid-area: five;
     }
-    .a66{
+
+    .a66 {
         grid-area: six;
     }
-    .a77{
+
+    .a77 {
         grid-area: seven;
     }
-    .a88{
+
+    .a88 {
         grid-area: eight;
     }
 
     /*about section end
 
     start What ido section */
+    .what-ido-section-perent {
+        height: 1500px;
+    }
 
+    .what-ido-perent {
+        max-width: 400px;
+        padding: 0 80px;
+        gap: 50px;
+    }
+
+    .what-ido-perent p {
+        color: gray;
+        line-height: 20px;
+        font-size: 13px;
+    }
+
+    .ido-skill-perent {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* skill section end
+
+resume section start*/
+
+    .resume-section-perent {
+        height: 1350px;
+    }
+
+    .resume-all-info {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* resume section end
+
+    start work section */
+
+    .work-section-perent {
+        height: 550px;
+        width: 100%;
+    }
+
+    .work-item-perent {
+        width: 400px;
+        display: grid;
+        justify-content: center;
+        grid-auto-rows: 100px;
+        gap: 10px;
+        padding-top: 0px;
+    }
+
+    .contuct-perent{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .contuct-left input{
+        height: 75px;
+        width: 350px;
+    }
+    .contuct-right{
+        width: 410px;
+    }
 }
