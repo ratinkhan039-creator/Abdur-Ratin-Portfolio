@@ -618,6 +618,7 @@ resume section start*/
     .contuct-perent{
         display: flex;
         flex-wrap: wrap;
+        height: 750px;
     }
     .contuct-left input{
         height: 75px;
